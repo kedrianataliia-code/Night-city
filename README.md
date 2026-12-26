@@ -12,7 +12,7 @@ Drift through corners, charge your nitro and defeat your rivals.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Version](https://img.shields.io/badge/Version-1.0-00E5FF?style=for-the-badge)
 
-## [🎮 PLAY NOW](https://YOUR_USERNAME.github.io/neon-racing/)
+## [🎮 PLAY NOW](https://kedrianataliia-code.github.io/neon-racing/)
 
 No installation required. Play directly in your browser.
 
